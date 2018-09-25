@@ -10,12 +10,12 @@ We have chosen most commonly used visualizations and these projects work by read
 
 ## List of Visualizations
 
- - [Stacked/Grouped Bars](https://github.com/tahir1122/Unity.Vis/wiki/Stacked-Bar-Chart)
+ - [Stacked/Grouped Bars](https://github.com/ImmersiveAnalyticsUNCC/Unity.Vis/wiki/Stacked-Bar-Chart)
  - Matrix
  - Zoomable treemap
- - [Circular Heatchart](https://github.com/tahir1122/Unity.Vis/wiki/Circular-Heatchart)
- - [Bubble chart](https://github.com/tahir1122/Unity.Vis/wiki/Bubble-Chart)
- - [Scatterplot](https://github.com/tahir1122/Unity.Vis/wiki/Scatterplot)
+ - [Circular Heatchart](https://github.com/ImmersiveAnalyticsUNCC/Unity.Vis/wiki/Circular-Heatchart)
+ - [Bubble chart](https://github.com/ImmersiveAnalyticsUNCC/Unity.Vis/wiki/Bubble-Chart)
+ - [Scatterplot](https://github.com/ImmersiveAnalyticsUNCC/Unity.Vis/wiki/Scatterplot)
 
 ---
 
@@ -23,7 +23,7 @@ We have chosen most commonly used visualizations and these projects work by read
 
 ## Generic utilities
 
-- We've started to design a generic data adaptor. ([Checkout this file](https://github.com/tahir1122/Unity.Vis/blob/master/DataAdapter.cs))
+- We've started to design a generic data adaptor. ([Checkout this file](https://github.com/ImmersiveAnalyticsUNCC/Unity.Vis/blob/master/DataAdapter.cs))
     - Currently has an implementation for csv files and a simple json reader. The json reader comes from here: [http://wiki.unity3d.com/index.php/SimpleJSON](http://wiki.unity3d.com/index.php/SimpleJSON)
 - [Custom Mesh Generation]()
 - [Selections & Data Binding](https://bitbucket.org/luad/unity.vis/wiki/Selection%20&%20Data%20Binding)
