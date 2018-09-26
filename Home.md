@@ -2,7 +2,7 @@
 
 ---
 
-This work is designed to provide basic projects of Unity3D visualizations that students can use in their projects and extend them further as needed.
+This work provides a library of example immersive visualization and interaction projects built with Unity3D for AR (HoloLens) and VR (Rift and Vive).
 
 We have chosen most commonly used visualizations and these projects work by reading data from CSV files and displaying it using respective visualizations.
 
@@ -44,6 +44,13 @@ Tahir Mahmood - tmahmood@uncc.edu
 Akshay Murari - aayyanch@uncc.edu
 
 Willis Fulmer - wfulmer1@uncc.edu
+
+---
+
+## Example snapshots
+
+![Bar Chart](https://github.com/ImmersiveAnalyticsUNCC/Unity.Vis/blob/master/barChart.png)
+![heatchart](https://github.com/ImmersiveAnalyticsUNCC/Unity.Vis/blob/master/Circular_Heatchart_Example.png)
 
 ---
 
