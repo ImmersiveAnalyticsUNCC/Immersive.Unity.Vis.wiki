@@ -11,11 +11,16 @@ We have chosen most commonly used visualizations and these projects work by read
 ## List of Visualizations
 
  - [Stacked/Grouped Bars](https://github.com/ImmersiveAnalyticsUNCC/Unity.Vis/wiki/Stacked-Bar-Chart)
- - Matrix
- - Zoomable treemap
  - [Circular Heatchart](https://github.com/ImmersiveAnalyticsUNCC/Unity.Vis/wiki/Circular-Heatchart)
  - [Bubble chart](https://github.com/ImmersiveAnalyticsUNCC/Unity.Vis/wiki/Bubble-Chart)
  - [Scatterplot](https://github.com/ImmersiveAnalyticsUNCC/Unity.Vis/wiki/Scatterplot)
+ - Image / image stack
+ - Node link network visualization
+ - Parallel coordinate
+ - Radical layout
+ - Matrix
+ - Geospatial visualization
+ - Zoomable treemap
 
 ---
 
