@@ -40,6 +40,8 @@ Akshay Murari - aayyanch@uncc.edu
 
 Willis Fulmer - wfulmer1@uncc.edu
 
-Past Contributors:
+---
+
+## Past Contributors:
 
 Timothy Hayduk (May 2018)
