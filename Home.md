@@ -1,4 +1,4 @@
-# Unity Vis
+# Immersive Unity Vis
 
 ---
 
@@ -39,3 +39,7 @@ Tahir Mahmood - tmahmood@uncc.edu
 Akshay Murari - aayyanch@uncc.edu
 
 Willis Fulmer - wfulmer1@uncc.edu
+
+Past Contributors:
+
+Timothy Hayduk (May 2018)
