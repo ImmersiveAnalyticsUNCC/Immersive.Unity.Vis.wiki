@@ -4,3 +4,5 @@ This project visualizes complex structures and connections using node-link diagr
 
 ![1](https://github.com/ImmersiveAnalyticsUNCC/Immersive.Unity.Vis/blob/master/node-link.png)
 ![](https://github.com/ImmersiveAnalyticsUNCC/Immersive.Unity.Vis/blob/master/node-link1.png)
+
+[Download Project](https://github.com/ImmersiveAnalyticsUNCC/Immersive.Unity.Vis/archive/master.zip)
