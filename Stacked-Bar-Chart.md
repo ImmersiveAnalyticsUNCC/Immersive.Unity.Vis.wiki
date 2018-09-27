@@ -8,4 +8,4 @@ Script barCharts.cs read CSV file using DataAdapter.cs and based on rows and col
 
 ![Bar Chart](https://github.com/ImmersiveAnalyticsUNCC/Unity.Vis/blob/master/barChart.png)
 
-[Download Project](https://github.com/ImmersiveAnalyticsUNCC/Unity.Vis/blob/master/Stacked_Bars.zip)
+[Download Project](https://github.com/ImmersiveAnalyticsUNCC/Immersive.Unity.Vis/archive/master.zip)
