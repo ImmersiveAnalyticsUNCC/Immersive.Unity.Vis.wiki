@@ -12,4 +12,4 @@ Also take a look at the CustomMeshGenerator script. This is a good place to coll
 
 ![heatchart](https://github.com/ImmersiveAnalyticsUNCC/Unity.Vis/blob/master/Circular_Heatchart_Example.png)
 
-[Download Project](https://github.com/ImmersiveAnalyticsUNCC/Unity.Vis/blob/master/Circular_Heatchart.zip)
+[Download Project](https://github.com/ImmersiveAnalyticsUNCC/Immersive.Unity.Vis/archive/master.zip)
