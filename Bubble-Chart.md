@@ -10,4 +10,4 @@ Script Datanode.cs reads in the data and instantiates nodes(bubbles). Nodes are 
 
 ![Bubble_Chart](https://github.com/ImmersiveAnalyticsUNCC/Unity.Vis/blob/master/bubble_chart.png)
 
-[Download project](https://github.com/ImmersiveAnalyticsUNCC/Unity.Vis/blob/master/Bubble_Chart.zip)
+[Download project](https://github.com/ImmersiveAnalyticsUNCC/Immersive.Unity.Vis/archive/master.zip)
