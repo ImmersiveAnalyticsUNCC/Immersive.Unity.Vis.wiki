@@ -8,4 +8,4 @@ Script scatterplot.cs loads in data from a CSV file and instantiates Unity3D pri
 
 ![](https://github.com/ImmersiveAnalyticsUNCC/Unity.Vis/blob/master/scatterplot.png)
 
-[Download project](https://github.com/ImmersiveAnalyticsUNCC/Immersive.Unity.Vis/tree/master/Scatterplot)
+[Download project](https://github.com/ImmersiveAnalyticsUNCC/Immersive.Unity.Vis/archive/master.zip)
