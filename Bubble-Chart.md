@@ -8,6 +8,6 @@ Script dataset.cs holds example data, but developers may also load custom files.
 
 Script Datanode.cs reads in the data and instantiates nodes(bubbles). Nodes are randomly placed in the scene such that they do not collide with each other and hovering over each node displays its respective information from the data.
 
-![Bubble_Chart](https://github.com/ImmersiveAnalyticsUNCC/Unity.Vis/blob/master/bubble_chart.png)
+![Bubble_Chart](https://github.com/ImmersiveAnalyticsUNCC/Immersive.Unity.Vis/blob/master/Bubble_Chart/bubble_chart.png)
 
 [Download project](https://github.com/ImmersiveAnalyticsUNCC/Immersive.Unity.Vis/archive/master.zip)
