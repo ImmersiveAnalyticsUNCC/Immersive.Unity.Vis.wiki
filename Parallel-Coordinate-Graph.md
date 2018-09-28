@@ -1,6 +1,6 @@
 # **This page is still under construction**
 
-![](https://github.com/ImmersiveAnalyticsUNCC/Unity.Vis/blob/master/ParallelCoordinate.png)
+![](https://github.com/ImmersiveAnalyticsUNCC/Immersive.Unity.Vis/blob/master/ParallelCoordinate/ParallelCoordinate.png)
 
 Timothy Hayduk - 3D Map Layout, Chemical bar graph (Converted to Pie Chart), multi-chart comparisons, Parallel Coordinate Graph, Data conversion.
 Willis Fulmer - Interaction, VR Integration, 3D state conversion, filtering algorithm, Parallel Coordinate Graph, Controller integration.
