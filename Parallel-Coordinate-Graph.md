@@ -1,4 +1,4 @@
-# **This page is under construction**
+# **This page is still under construction**
 
 ![](https://github.com/ImmersiveAnalyticsUNCC/Unity.Vis/blob/master/ParallelCoordinate.png)
 
