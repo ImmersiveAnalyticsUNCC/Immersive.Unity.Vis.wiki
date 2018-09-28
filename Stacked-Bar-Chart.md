@@ -6,6 +6,6 @@ NOTES:
 
 Script barCharts.cs read CSV file using DataAdapter.cs and based on rows and columns in data, constructs stacked bar charts with axes and labels for columns.
 
-![Bar Chart](https://github.com/ImmersiveAnalyticsUNCC/Unity.Vis/blob/master/barChart.png)
+![Bar Chart](https://github.com/ImmersiveAnalyticsUNCC/Immersive.Unity.Vis/blob/master/Stacked_Bars/barChart.png)
 
 [Download Project](https://github.com/ImmersiveAnalyticsUNCC/Immersive.Unity.Vis/archive/master.zip)
