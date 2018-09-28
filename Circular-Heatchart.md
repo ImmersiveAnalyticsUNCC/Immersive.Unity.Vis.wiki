@@ -10,6 +10,6 @@ It would be good to see if we can wrap all our data reading in here, so we can h
 
 Also take a look at the CustomMeshGenerator script. This is a good place to collect all of our mesh creation code.
 
-![heatchart](https://github.com/ImmersiveAnalyticsUNCC/Unity.Vis/blob/master/Circular_Heatchart_Example.png)
+![heatchart](https://github.com/ImmersiveAnalyticsUNCC/Immersive.Unity.Vis/blob/master/Circular_Heatchart/Circular_Heatchart_Example.png)
 
 [Download Project](https://github.com/ImmersiveAnalyticsUNCC/Immersive.Unity.Vis/archive/master.zip)
